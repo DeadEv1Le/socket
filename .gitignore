@@ -1,0 +1,14 @@
+# Игнорировать файлы локализации / перевода (Relocatable)
+*.mo
+*.po
+*.pot
+*.lproj/
+*.xlf
+*.xliff
+*.out
+# Игнорировать все текстовые файлы
+*.txt
+
+# Исключение: если вам ВСЁ ЖЕ нужно оставить файлы README.txt или LICENSE.txt
+!README.txt
+!LICENSE.txt
